@@ -1,0 +1,6 @@
+{
+  "name": "StoryTadabbur",
+  "description": "Aplikasi web interaktif pembaca cerita islami anak SD dengan fitur Tanya Ustadz AI berbasis Gemini, guardrails ketat hikmah akhlak, dan state Nanostores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
